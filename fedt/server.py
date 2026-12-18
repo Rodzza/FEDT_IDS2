@@ -366,7 +366,12 @@ class FedT(fedT_pb2_grpc.FedTServicer):
         utils.set_initial_params(self.model, data_train, label_train)
 
         self.global_trees = self.model.estimators_
-        self.strategy = FedForest(self.model)
+        # [UNLEARNING] CORREÇÃO (2026-12-17): o reset ao fim de cada round recria a estratégia.
+        # Antes, a exclusão do cliente esquecido era perdida aqui, e a validação do servidor
+        # voltava a usar os dados desse cliente a partir do round 21 (vazamento na seleção de árvores).
+        # Agora o bloqueio é repassado a cada reset. Ver docs/correcao_unlearning_validacao.md
+        # e tests/test_unlearning_validacao.py.
+        self.strategy = FedForest(self.model, excluded_clients=self.blocked_clients if self.blocked_clients else None)
 
         self.clientes_conectados = []
         self.clientes_respondidos = 0
