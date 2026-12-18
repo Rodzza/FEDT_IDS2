@@ -1,0 +1,42 @@
+% ============================================================
+% Parágrafo de comparação RF (Bagging) vs XGBoost (Boosting)
+% Formato IEEE NCA — inserir na seção Discussion ou Related Work
+% ============================================================
+
+Although gradient boosting methods such as XGBoost~\cite{chen2016xgboost}
+achieve competitive performance in centralized settings, their sequential
+tree-building mechanism introduces fundamental limitations in federated and
+privacy-preserving environments. Boosting requires the iterative computation
+of residual errors over the full dataset, which in a federated context implies
+sharing gradient information across clients in every round --- a process that
+exposes sensitive local data to potential inference attacks~\cite{zhu2019dlg}.
+Furthermore, machine unlearning in boosting-based models is computationally
+intractable without full model retraining, since each tree in the ensemble
+is functionally dependent on all preceding trees; removing the contribution
+of a single client propagates cascading errors throughout the entire model.
+
+In contrast, the independence property inherent to Bootstrap Aggregating
+(Bagging)~\cite{breiman1996bagging} makes Random Forests naturally compatible
+with federated learning. Each client trains its local trees independently,
+without requiring inter-client communication of gradients or residuals.
+This architectural property enables two key advantages in the proposed
+framework. First, federated aggregation is performed by transmitting only
+serialized decision trees, eliminating gradient exposure and reducing the
+attack surface for data reconstruction. Second, and most critically for
+privacy compliance, machine unlearning is achieved through selective
+\textit{tree purging}: all trees contributed by a target client are
+instantaneously removed from the global ensemble without any retraining
+cost, providing verifiable and computationally efficient unlearning
+guarantees~\cite{cao2015machineunlearning}.
+
+Our experimental results on the KuHAR dataset demonstrate that this
+architectural advantage does not entail a sacrifice in predictive
+performance. The proposed federated Random Forest achieved an average
+accuracy of 82.0\% and MCC of 79.5\% during the full federation phase
+(Rounds 1--20, 10 clients), and maintained 78.2\% accuracy and 75.3\%
+MCC after the unlearning event (Rounds 21--40, 9 clients), consistently
+outperforming the 9-client DeepMLP8 baseline in accuracy, recall, F1-score,
+and MCC across all training rounds. These results position federated Random
+Forests with machine unlearning as a practical and privacy-preserving
+alternative to centralized boosting approaches in federated activity
+recognition scenarios.

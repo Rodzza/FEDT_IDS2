@@ -1,0 +1,27 @@
+{
+    "0": {
+        "trees_by_client": 10,
+        "aggregation_time": 5.937891960144043,
+        "avg_execution_time": 27.146037650108337
+    },
+    "1": {
+        "trees_by_client": 20,
+        "aggregation_time": 6.295339345932007,
+        "avg_execution_time": 28.610858178138734
+    },
+    "2": {
+        "trees_by_client": 30,
+        "aggregation_time": 6.441446542739868,
+        "avg_execution_time": 39.28061225414276
+    },
+    "3": {
+        "trees_by_client": 40,
+        "aggregation_time": 8.343663930892944,
+        "avg_execution_time": 49.91225016117096
+    },
+    "4": {
+        "trees_by_client": 50,
+        "aggregation_time": 7.9598612785339355,
+        "avg_execution_time": 63.49907827377319
+    }
+}

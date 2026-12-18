@@ -1,0 +1,10 @@
+{
+  "run_dir": "/home/rodzza/Downloads/FEDT_IDS2-main/neural_network_training/results/kuhar_preprocessed_fft-7",
+  "num_clients": 10,
+  "final_round": 40,
+  "accuracy_mean_final": 0.3490334603040923,
+  "f1_mean_final": 0.3294433610940617,
+  "train_loss_mean_final": 1.8394735265055318,
+  "test_loss_mean_final": 3.3455512125017206,
+  "round_time_mean_final": 3.905155473285251
+}

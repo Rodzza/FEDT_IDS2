@@ -1,0 +1,13 @@
+[23:40:54] inicio ANTES (10 clientes) seed=1
+[00:03:13] fim ANTES seed=1 exit=0
+[00:03:13] inicio DEPOIS (sem cliente 0, 9 clientes) seed=1
+[00:11:47] fim DEPOIS seed=1 exit=0
+[00:11:47] inicio ANTES (10 clientes) seed=2
+[00:33:22] fim ANTES seed=2 exit=0
+[00:33:22] inicio DEPOIS (sem cliente 0, 9 clientes) seed=2
+[00:41:47] fim DEPOIS seed=2 exit=0
+[00:41:47] inicio ANTES (10 clientes) seed=3
+[01:03:33] fim ANTES seed=3 exit=0
+[01:03:33] inicio DEPOIS (sem cliente 0, 9 clientes) seed=3
+[01:12:15] fim DEPOIS seed=3 exit=0
+[01:12:15] TODAS AS EXECUCOES TERMINARAM

@@ -1,0 +1,3002 @@
+{
+    "0": {
+        "trees_by_client": 10,
+        "first_server_serialise_trees_size": 9254,
+        "fit_time": 0.021961450576782227,
+        "client_serialise_trees_size": 87975,
+        "final_server_serialise_trees_size": 762384,
+        "f1_score": 0.7606732134285218,
+        "mcc": 0.6838734482976182,
+        "accuracy": 0.9096989966555183,
+        "precision": 0.7059082892416226,
+        "recall": 0.9006765067650676,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9040590405904059,
+                0.014760147601476014,
+                0.0,
+                0.02952029520295203,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 7.342019081115723,
+        "round_start_time": 1773789292.293739,
+        "round_end_time": 1773789299.6357582,
+        "evaluate_time": 0.06989622116088867,
+        "inference_time": 0.01654529571533203
+    },
+    "1": {
+        "trees_by_client": 20,
+        "first_server_serialise_trees_size": 9386,
+        "fit_time": 0.11392354965209961,
+        "client_serialise_trees_size": 187419,
+        "final_server_serialise_trees_size": 1458123,
+        "f1_score": 0.7891161353627062,
+        "mcc": 0.7393143157034208,
+        "accuracy": 0.9331103678929766,
+        "precision": 0.7307539682539682,
+        "recall": 0.9049815498154982,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.04059040590405904,
+                0.9298892988929889,
+                0.014760147601476014,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 6.893046140670776,
+        "round_start_time": 1773789315.6955621,
+        "round_end_time": 1773789322.5886083,
+        "evaluate_time": 0.19582343101501465,
+        "inference_time": 0.037647247314453125
+    },
+    "2": {
+        "trees_by_client": 30,
+        "first_server_serialise_trees_size": 18921,
+        "fit_time": 0.18020296096801758,
+        "client_serialise_trees_size": 276288,
+        "final_server_serialise_trees_size": 2184874,
+        "f1_score": 0.7853737594464172,
+        "mcc": 0.7392461713295575,
+        "accuracy": 0.9331103678929766,
+        "precision": 0.7255681818181818,
+        "recall": 0.9049815498154982,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.033210332103321034,
+                0.9298892988929889,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 9.241556406021118,
+        "round_start_time": 1773789337.6885436,
+        "round_end_time": 1773789346.9301,
+        "evaluate_time": 0.10189986228942871,
+        "inference_time": 0.09680485725402832
+    },
+    "3": {
+        "trees_by_client": 40,
+        "first_server_serialise_trees_size": 28433,
+        "fit_time": 0.18485498428344727,
+        "client_serialise_trees_size": 372321,
+        "final_server_serialise_trees_size": 3004886,
+        "f1_score": 0.7964665286404417,
+        "mcc": 0.7574618403015436,
+        "accuracy": 0.939799331103679,
+        "precision": 0.7389610389610389,
+        "recall": 0.9062115621156211,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.033210332103321034,
+                0.9372693726937269,
+                0.014760147601476014,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 12.964430809020996,
+        "round_start_time": 1773789362.1254005,
+        "round_end_time": 1773789375.0898314,
+        "evaluate_time": 0.16197800636291504,
+        "inference_time": 0.03965306282043457
+    },
+    "4": {
+        "trees_by_client": 50,
+        "first_server_serialise_trees_size": 37663,
+        "fit_time": 0.4555356502532959,
+        "client_serialise_trees_size": 456892,
+        "final_server_serialise_trees_size": 3677855,
+        "f1_score": 0.7935353535353534,
+        "mcc": 0.7574965679085336,
+        "accuracy": 0.939799331103679,
+        "precision": 0.7354166666666666,
+        "recall": 0.9062115621156211,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.025830258302583026,
+                0.9372693726937269,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 14.914348363876343,
+        "round_start_time": 1773789390.1945255,
+        "round_end_time": 1773789405.1088738,
+        "evaluate_time": 0.25304722785949707,
+        "inference_time": 0.049674272537231445
+    },
+    "5": {
+        "trees_by_client": 60,
+        "first_server_serialise_trees_size": 47215,
+        "fit_time": 0.38779449462890625,
+        "client_serialise_trees_size": 554252,
+        "final_server_serialise_trees_size": 4499352,
+        "f1_score": 0.7988624704404171,
+        "mcc": 0.7670091072290143,
+        "accuracy": 0.9431438127090301,
+        "precision": 0.7416666666666667,
+        "recall": 0.9068265682656826,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.025830258302583026,
+                0.940959409594096,
+                0.01845018450184502,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 17.337135076522827,
+        "round_start_time": 1773789420.2525384,
+        "round_end_time": 1773789437.5896735,
+        "evaluate_time": 0.24303650856018066,
+        "inference_time": 0.06714510917663574
+    },
+    "6": {
+        "trees_by_client": 70,
+        "first_server_serialise_trees_size": 57189,
+        "fit_time": 0.49498939514160156,
+        "client_serialise_trees_size": 648881,
+        "final_server_serialise_trees_size": 5033600,
+        "f1_score": 0.7935353535353534,
+        "mcc": 0.7574965679085336,
+        "accuracy": 0.939799331103679,
+        "precision": 0.7354166666666666,
+        "recall": 0.9062115621156211,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.025830258302583026,
+                0.9372693726937269,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 18.831284046173096,
+        "round_start_time": 1773789452.730518,
+        "round_end_time": 1773789471.5618021,
+        "evaluate_time": 0.31804442405700684,
+        "inference_time": 0.14574646949768066
+    },
+    "7": {
+        "trees_by_client": 80,
+        "first_server_serialise_trees_size": 66360,
+        "fit_time": 0.38736724853515625,
+        "client_serialise_trees_size": 717781,
+        "final_server_serialise_trees_size": 5989934,
+        "f1_score": 0.7893448371715097,
+        "mcc": 0.7482220528676561,
+        "accuracy": 0.9364548494983278,
+        "precision": 0.7302579365079366,
+        "recall": 0.9055965559655595,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.02952029520295203,
+                0.933579335793358,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 25.05777859687805,
+        "round_start_time": 1773789486.7985334,
+        "round_end_time": 1773789511.856312,
+        "evaluate_time": 0.17406702041625977,
+        "inference_time": 0.0653388500213623
+    },
+    "8": {
+        "trees_by_client": 90,
+        "first_server_serialise_trees_size": 75942,
+        "fit_time": 0.47532153129577637,
+        "client_serialise_trees_size": 832828,
+        "final_server_serialise_trees_size": 6560669,
+        "f1_score": 0.794673202614379,
+        "mcc": 0.757447865541925,
+        "accuracy": 0.939799331103679,
+        "precision": 0.7365079365079366,
+        "recall": 0.9062115621156211,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.02952029520295203,
+                0.9372693726937269,
+                0.01845018450184502,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 26.40140461921692,
+        "round_start_time": 1773789526.9799058,
+        "round_end_time": 1773789553.3813105,
+        "evaluate_time": 0.11032247543334961,
+        "inference_time": 0.05411648750305176
+    },
+    "9": {
+        "trees_by_client": 100,
+        "first_server_serialise_trees_size": 85329,
+        "fit_time": 0.5354194641113281,
+        "client_serialise_trees_size": 911057,
+        "final_server_serialise_trees_size": 7268627,
+        "f1_score": 0.7907033805888767,
+        "mcc": 0.7482008106570612,
+        "accuracy": 0.9364548494983278,
+        "precision": 0.7318181818181818,
+        "recall": 0.9055965559655595,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.033210332103321034,
+                0.933579335793358,
+                0.01845018450184502,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 24.46411967277527,
+        "round_start_time": 1773789568.4915326,
+        "round_end_time": 1773789592.9556522,
+        "evaluate_time": 0.2021799087524414,
+        "inference_time": 0.10175418853759766
+    },
+    "10": {
+        "trees_by_client": 110,
+        "first_server_serialise_trees_size": 94788,
+        "fit_time": 0.46396636962890625,
+        "client_serialise_trees_size": 1014211,
+        "final_server_serialise_trees_size": 8152535,
+        "f1_score": 0.8032918812686365,
+        "mcc": 0.7769031565327575,
+        "accuracy": 0.9464882943143813,
+        "precision": 0.7473684210526317,
+        "recall": 0.9074415744157441,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.02214022140221402,
+                0.9446494464944649,
+                0.01845018450184502,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 29.236172199249268,
+        "round_start_time": 1773789608.1242177,
+        "round_end_time": 1773789637.36039,
+        "evaluate_time": 0.3670504093170166,
+        "inference_time": 0.10473752021789551
+    },
+    "11": {
+        "trees_by_client": 120,
+        "first_server_serialise_trees_size": 104198,
+        "fit_time": 0.9863853454589844,
+        "client_serialise_trees_size": 1106061,
+        "final_server_serialise_trees_size": 8745283,
+        "f1_score": 0.802660160838529,
+        "mcc": 0.7770122798503731,
+        "accuracy": 0.9464882943143813,
+        "precision": 0.7474537037037038,
+        "recall": 0.9074415744157441,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.01845018450184502,
+                0.9446494464944649,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 30.400932788848877,
+        "round_start_time": 1773789652.5626936,
+        "round_end_time": 1773789682.9636264,
+        "evaluate_time": 0.40008068084716797,
+        "inference_time": 0.17665648460388184
+    },
+    "12": {
+        "trees_by_client": 130,
+        "first_server_serialise_trees_size": 113403,
+        "fit_time": 0.7768223285675049,
+        "client_serialise_trees_size": 1196325,
+        "final_server_serialise_trees_size": 9120228,
+        "f1_score": 0.7619406834300451,
+        "mcc": 0.6908218593116217,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7017746913580246,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.01845018450184502,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 33.48710489273071,
+        "round_start_time": 1773789698.212563,
+        "round_end_time": 1773789731.699668,
+        "evaluate_time": 0.4150412082672119,
+        "inference_time": 0.17290019989013672
+    },
+    "13": {
+        "trees_by_client": 140,
+        "first_server_serialise_trees_size": 122966,
+        "fit_time": 1.6915440559387207,
+        "client_serialise_trees_size": 1294751,
+        "final_server_serialise_trees_size": 9878462,
+        "f1_score": 0.7650557700557701,
+        "mcc": 0.6983196326670815,
+        "accuracy": 0.9163879598662207,
+        "precision": 0.704861111111111,
+        "recall": 0.9019065190651906,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.04797047970479705,
+                0.9114391143911439,
+                0.02214022140221402,
+                0.0,
+                0.01845018450184502,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 40.68646812438965,
+        "round_start_time": 1773789747.0017252,
+        "round_end_time": 1773789787.6881933,
+        "evaluate_time": 0.464632511138916,
+        "inference_time": 0.1540541648864746
+    },
+    "14": {
+        "trees_by_client": 150,
+        "first_server_serialise_trees_size": 132364,
+        "fit_time": 1.0433905124664307,
+        "client_serialise_trees_size": 1378168,
+        "final_server_serialise_trees_size": 11037291,
+        "f1_score": 0.7988624704404171,
+        "mcc": 0.7670091072290143,
+        "accuracy": 0.9431438127090301,
+        "precision": 0.7416666666666667,
+        "recall": 0.9068265682656826,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.025830258302583026,
+                0.940959409594096,
+                0.01845018450184502,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 43.674063205718994,
+        "round_start_time": 1773789802.9395375,
+        "round_end_time": 1773789846.6136007,
+        "evaluate_time": 0.5682616233825684,
+        "inference_time": 0.2366955280303955
+    },
+    "15": {
+        "trees_by_client": 160,
+        "first_server_serialise_trees_size": 141489,
+        "fit_time": 0.9260413646697998,
+        "client_serialise_trees_size": 1454261,
+        "final_server_serialise_trees_size": 11878807,
+        "f1_score": 0.7893448371715097,
+        "mcc": 0.7482220528676561,
+        "accuracy": 0.9364548494983278,
+        "precision": 0.7302579365079366,
+        "recall": 0.9055965559655595,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.02952029520295203,
+                0.933579335793358,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 40.66666293144226,
+        "round_start_time": 1773789861.9215324,
+        "round_end_time": 1773789902.5881953,
+        "evaluate_time": 0.583003044128418,
+        "inference_time": 0.23011445999145508
+    },
+    "16": {
+        "trees_by_client": 170,
+        "first_server_serialise_trees_size": 151367,
+        "fit_time": 0.971538782119751,
+        "client_serialise_trees_size": 1542327,
+        "final_server_serialise_trees_size": 12386284,
+        "f1_score": 0.8032918812686365,
+        "mcc": 0.7769031565327575,
+        "accuracy": 0.9464882943143813,
+        "precision": 0.7473684210526317,
+        "recall": 0.9074415744157441,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.02214022140221402,
+                0.9446494464944649,
+                0.01845018450184502,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 41.833685874938965,
+        "round_start_time": 1773789917.896525,
+        "round_end_time": 1773789959.7302108,
+        "evaluate_time": 0.5637099742889404,
+        "inference_time": 0.3032712936401367
+    },
+    "17": {
+        "trees_by_client": 180,
+        "first_server_serialise_trees_size": 160824,
+        "fit_time": 0.6120262145996094,
+        "client_serialise_trees_size": 1645394,
+        "final_server_serialise_trees_size": 13264127,
+        "f1_score": 0.802660160838529,
+        "mcc": 0.7770122798503731,
+        "accuracy": 0.9464882943143813,
+        "precision": 0.7474537037037038,
+        "recall": 0.9074415744157441,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.01845018450184502,
+                0.9446494464944649,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 44.80786347389221,
+        "round_start_time": 1773789975.1607373,
+        "round_end_time": 1773790019.9686007,
+        "evaluate_time": 0.6017677783966064,
+        "inference_time": 0.43341994285583496
+    },
+    "18": {
+        "trees_by_client": 190,
+        "first_server_serialise_trees_size": 170665,
+        "fit_time": 1.4400429725646973,
+        "client_serialise_trees_size": 1745776,
+        "final_server_serialise_trees_size": 14060211,
+        "f1_score": 0.7853737594464172,
+        "mcc": 0.7392461713295575,
+        "accuracy": 0.9331103678929766,
+        "precision": 0.7255681818181818,
+        "recall": 0.9049815498154982,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.033210332103321034,
+                0.9298892988929889,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 47.42225980758667,
+        "round_start_time": 1773790035.4945168,
+        "round_end_time": 1773790082.9167767,
+        "evaluate_time": 0.36108922958374023,
+        "inference_time": 0.27176523208618164
+    },
+    "19": {
+        "trees_by_client": 200,
+        "first_server_serialise_trees_size": 179847,
+        "fit_time": 1.3074955940246582,
+        "client_serialise_trees_size": 1851521,
+        "final_server_serialise_trees_size": 14714261,
+        "f1_score": 0.7893448371715097,
+        "mcc": 0.7482220528676561,
+        "accuracy": 0.9364548494983278,
+        "precision": 0.7302579365079366,
+        "recall": 0.9055965559655595,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.02952029520295203,
+                0.933579335793358,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 49.432255268096924,
+        "round_start_time": 1773790098.2755501,
+        "round_end_time": 1773790147.7078054,
+        "evaluate_time": 0.7654135227203369,
+        "inference_time": 0.43533778190612793
+    },
+    "20": {
+        "trees_by_client": 210,
+        "first_server_serialise_trees_size": 189644,
+        "fit_time": 1.2883446216583252,
+        "client_serialise_trees_size": 1919588,
+        "final_server_serialise_trees_size": 9018871,
+        "f1_score": 0.7682303732303732,
+        "mcc": 0.6983245024394819,
+        "accuracy": 0.9163879598662207,
+        "precision": 0.7073302469135804,
+        "recall": 0.9019065190651906,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9114391143911439,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 20.85231924057007,
+        "round_start_time": 1773790163.2905233,
+        "round_end_time": 1773790184.1428425,
+        "evaluate_time": 0.5242815017700195,
+        "inference_time": 0.25318431854248047
+    },
+    "21": {
+        "trees_by_client": 220,
+        "first_server_serialise_trees_size": 198709,
+        "fit_time": 0.8266992568969727,
+        "client_serialise_trees_size": 2018894,
+        "final_server_serialise_trees_size": 9531990,
+        "f1_score": 0.7682303732303732,
+        "mcc": 0.6983245024394819,
+        "accuracy": 0.9163879598662207,
+        "precision": 0.7073302469135804,
+        "recall": 0.9019065190651906,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9114391143911439,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 22.61728262901306,
+        "round_start_time": 1773790199.4616563,
+        "round_end_time": 1773790222.078939,
+        "evaluate_time": 0.7156825065612793,
+        "inference_time": 0.37864089012145996
+    },
+    "22": {
+        "trees_by_client": 230,
+        "first_server_serialise_trees_size": 208071,
+        "fit_time": 1.0453834533691406,
+        "client_serialise_trees_size": 2090425,
+        "final_server_serialise_trees_size": 10034193,
+        "f1_score": 0.7632776797670414,
+        "mcc": 0.6907599391465389,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7018155410312273,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9077490774907749,
+                0.025830258302583026,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 23.14560294151306,
+        "round_start_time": 1773790237.5275195,
+        "round_end_time": 1773790260.6731224,
+        "evaluate_time": 0.4319121837615967,
+        "inference_time": 0.20514941215515137
+    },
+    "23": {
+        "trees_by_client": 240,
+        "first_server_serialise_trees_size": 217481,
+        "fit_time": 1.5146288871765137,
+        "client_serialise_trees_size": 2175421,
+        "final_server_serialise_trees_size": 10397357,
+        "f1_score": 0.7682303732303732,
+        "mcc": 0.6983245024394819,
+        "accuracy": 0.9163879598662207,
+        "precision": 0.7073302469135804,
+        "recall": 0.9019065190651906,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9114391143911439,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 25.372276782989502,
+        "round_start_time": 1773790275.9395258,
+        "round_end_time": 1773790301.3118026,
+        "evaluate_time": 0.2500474452972412,
+        "inference_time": 0.1100311279296875
+    },
+    "24": {
+        "trees_by_client": 250,
+        "first_server_serialise_trees_size": 226469,
+        "fit_time": 1.3781390190124512,
+        "client_serialise_trees_size": 2302798,
+        "final_server_serialise_trees_size": 10758701,
+        "f1_score": 0.7632776797670414,
+        "mcc": 0.6907599391465389,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7018155410312273,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9077490774907749,
+                0.025830258302583026,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 24.31010150909424,
+        "round_start_time": 1773790316.4875324,
+        "round_end_time": 1773790340.797634,
+        "evaluate_time": 0.6695802211761475,
+        "inference_time": 0.23675036430358887
+    },
+    "25": {
+        "trees_by_client": 260,
+        "first_server_serialise_trees_size": 236431,
+        "fit_time": 1.8779199123382568,
+        "client_serialise_trees_size": 2394647,
+        "final_server_serialise_trees_size": 11280725,
+        "f1_score": 0.7632776797670414,
+        "mcc": 0.6907599391465389,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7018155410312273,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9077490774907749,
+                0.025830258302583026,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 25.16161274909973,
+        "round_start_time": 1773790356.1175263,
+        "round_end_time": 1773790381.279139,
+        "evaluate_time": 0.6976680755615234,
+        "inference_time": 0.4342844486236572
+    },
+    "26": {
+        "trees_by_client": 270,
+        "first_server_serialise_trees_size": 246145,
+        "fit_time": 1.8791382312774658,
+        "client_serialise_trees_size": 2487072,
+        "final_server_serialise_trees_size": 11703365,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 26.76627492904663,
+        "round_start_time": 1773790396.7795243,
+        "round_end_time": 1773790423.5457993,
+        "evaluate_time": 0.5902776718139648,
+        "inference_time": 0.2276296615600586
+    },
+    "27": {
+        "trees_by_client": 280,
+        "first_server_serialise_trees_size": 255043,
+        "fit_time": 1.566746473312378,
+        "client_serialise_trees_size": 2562944,
+        "final_server_serialise_trees_size": 12138436,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 28.469322204589844,
+        "round_start_time": 1773790438.8555162,
+        "round_end_time": 1773790467.3248384,
+        "evaluate_time": 0.2219715118408203,
+        "inference_time": 0.12405228614807129
+    },
+    "28": {
+        "trees_by_client": 290,
+        "first_server_serialise_trees_size": 264123,
+        "fit_time": 2.317786455154419,
+        "client_serialise_trees_size": 2644333,
+        "final_server_serialise_trees_size": 12618801,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 31.02989149093628,
+        "round_start_time": 1773790482.5045545,
+        "round_end_time": 1773790513.534446,
+        "evaluate_time": 1.4931855201721191,
+        "inference_time": 0.31715846061706543
+    },
+    "29": {
+        "trees_by_client": 300,
+        "first_server_serialise_trees_size": 273089,
+        "fit_time": 1.8445477485656738,
+        "client_serialise_trees_size": 2771504,
+        "final_server_serialise_trees_size": 12985363,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 32.60720157623291,
+        "round_start_time": 1773790528.9215283,
+        "round_end_time": 1773790561.52873,
+        "evaluate_time": 0.7171883583068848,
+        "inference_time": 0.4591989517211914
+    },
+    "30": {
+        "trees_by_client": 310,
+        "first_server_serialise_trees_size": 283232,
+        "fit_time": 2.17323637008667,
+        "client_serialise_trees_size": 2846922,
+        "final_server_serialise_trees_size": 13486135,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 33.7815146446228,
+        "round_start_time": 1773790577.0626655,
+        "round_end_time": 1773790610.84418,
+        "evaluate_time": 0.9890413284301758,
+        "inference_time": 0.2595970630645752
+    },
+    "31": {
+        "trees_by_client": 320,
+        "first_server_serialise_trees_size": 292600,
+        "fit_time": 2.496438980102539,
+        "client_serialise_trees_size": 2902002,
+        "final_server_serialise_trees_size": 13854160,
+        "f1_score": 0.7632776797670414,
+        "mcc": 0.6907599391465389,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7018155410312273,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9077490774907749,
+                0.025830258302583026,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 31.93498420715332,
+        "round_start_time": 1773790626.1645448,
+        "round_end_time": 1773790658.099529,
+        "evaluate_time": 0.9176537990570068,
+        "inference_time": 0.3413665294647217
+    },
+    "32": {
+        "trees_by_client": 330,
+        "first_server_serialise_trees_size": 301318,
+        "fit_time": 1.7770535945892334,
+        "client_serialise_trees_size": 3014718,
+        "final_server_serialise_trees_size": 14313715,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 34.60869741439819,
+        "round_start_time": 1773790673.5125253,
+        "round_end_time": 1773790708.1212227,
+        "evaluate_time": 0.8235335350036621,
+        "inference_time": 0.38535475730895996
+    },
+    "33": {
+        "trees_by_client": 340,
+        "first_server_serialise_trees_size": 311631,
+        "fit_time": 2.4233896732330322,
+        "client_serialise_trees_size": 3123804,
+        "final_server_serialise_trees_size": 14708249,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 38.19139838218689,
+        "round_start_time": 1773790723.5797513,
+        "round_end_time": 1773790761.7711496,
+        "evaluate_time": 1.1442081928253174,
+        "inference_time": 0.682685375213623
+    },
+    "34": {
+        "trees_by_client": 350,
+        "first_server_serialise_trees_size": 321357,
+        "fit_time": 2.310516357421875,
+        "client_serialise_trees_size": 3229286,
+        "final_server_serialise_trees_size": 15195077,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 34.44328331947327,
+        "round_start_time": 1773790777.564338,
+        "round_end_time": 1773790812.0076213,
+        "evaluate_time": 0.9661986827850342,
+        "inference_time": 0.43152737617492676
+    },
+    "35": {
+        "trees_by_client": 360,
+        "first_server_serialise_trees_size": 330098,
+        "fit_time": 1.2594513893127441,
+        "client_serialise_trees_size": 3306854,
+        "final_server_serialise_trees_size": 15628517,
+        "f1_score": 0.7682303732303732,
+        "mcc": 0.6983245024394819,
+        "accuracy": 0.9163879598662207,
+        "precision": 0.7073302469135804,
+        "recall": 0.9019065190651906,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9114391143911439,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 36.589967489242554,
+        "round_start_time": 1773790827.5145862,
+        "round_end_time": 1773790864.1045537,
+        "evaluate_time": 0.8239462375640869,
+        "inference_time": 0.5918292999267578
+    },
+    "36": {
+        "trees_by_client": 370,
+        "first_server_serialise_trees_size": 338958,
+        "fit_time": 1.9923505783081055,
+        "client_serialise_trees_size": 3370625,
+        "final_server_serialise_trees_size": 16054947,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 35.18614411354065,
+        "round_start_time": 1773790879.7735274,
+        "round_end_time": 1773790914.9596715,
+        "evaluate_time": 0.8354074954986572,
+        "inference_time": 0.44838452339172363
+    },
+    "37": {
+        "trees_by_client": 380,
+        "first_server_serialise_trees_size": 350378,
+        "fit_time": 2.295444965362549,
+        "client_serialise_trees_size": 3483554,
+        "final_server_serialise_trees_size": 16478378,
+        "f1_score": 0.7652507879596618,
+        "mcc": 0.6908416543224153,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7044642857142858,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.055350553505535055,
+                0.9077490774907749,
+                0.02214022140221402,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 36.54495048522949,
+        "round_start_time": 1773790930.4805439,
+        "round_end_time": 1773790967.0254943,
+        "evaluate_time": 0.9586653709411621,
+        "inference_time": 0.41285252571105957
+    },
+    "38": {
+        "trees_by_client": 390,
+        "first_server_serialise_trees_size": 359512,
+        "fit_time": 2.094818592071533,
+        "client_serialise_trees_size": 3564155,
+        "final_server_serialise_trees_size": 17033159,
+        "f1_score": 0.7663927663927663,
+        "mcc": 0.6982624272888344,
+        "accuracy": 0.9163879598662207,
+        "precision": 0.7049019607843138,
+        "recall": 0.9019065190651906,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.04797047970479705,
+                0.9114391143911439,
+                0.025830258302583026,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 37.231335401535034,
+        "round_start_time": 1773790982.5225048,
+        "round_end_time": 1773791019.7538402,
+        "evaluate_time": 0.7744953632354736,
+        "inference_time": 0.40218234062194824
+    },
+    "39": {
+        "trees_by_client": 400,
+        "first_server_serialise_trees_size": 368312,
+        "fit_time": 2.1258668899536133,
+        "client_serialise_trees_size": 3675933,
+        "final_server_serialise_trees_size": 17200356,
+        "f1_score": 0.7632776797670414,
+        "mcc": 0.6907599391465389,
+        "accuracy": 0.9130434782608695,
+        "precision": 0.7018155410312273,
+        "recall": 0.9012915129151292,
+        "confusion_matrix": [
+            [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.05166051660516605,
+                0.9077490774907749,
+                0.025830258302583026,
+                0.0,
+                0.014760147601476014,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.5,
+                0.0,
+                0.5,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "DoS/DDoS",
+            "Info_Gathering",
+            "Injection",
+            "MITM",
+            "Malware",
+            "Normal"
+        ],
+        "round_time": 38.9438955783844,
+        "round_start_time": 1773791035.2475069,
+        "round_end_time": 1773791074.1914024,
+        "evaluate_time": 0.9537575244903564,
+        "inference_time": 0.6223306655883789
+    }
+}

@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.3}
+\caption{Performance Comparison: Federated Random Forest vs.\ DeepMLP8 (8-Layer NN)\\
+All-rounds averages on KuHAR dataset (bold = best per column / scenario).}
+\label{tab:rf_vs_nn}
+\centering
+\begin{tabular}{l c c c c c}
+\hline
+\textbf{Model} & \textbf{Clients} & \textbf{Acc.} & \textbf{F1} & \textbf{Prec.} & \textbf{Recall} \\
+\hline
+\multicolumn{6}{l}{\textit{Scenario A — 10-Client Federation (Rounds 1--20)}} \\
+\hline
+FedTreeUL-Before & 10 & 0.820 & 0.700 & 0.710 & 0.761 \\
+NN-Before & 10 & \textbf{0.862} & \textbf{0.865} & \textbf{0.903} & \textbf{0.862} \\
+\hline
+\multicolumn{6}{l}{\textit{Scenario B — 9-Client Federation (RF: Rounds 21--40 post-unlearning; NN: W/o Client 0)}} \\
+\hline
+FedTreeUL-After & 9 & \textbf{0.782} & \textbf{0.647} & 0.655 & \textbf{0.722} \\
+NN-After & 9 & 0.667 & 0.642 & \textbf{0.704} & 0.667 \\
+\hline
+\end{tabular}
+\end{table}

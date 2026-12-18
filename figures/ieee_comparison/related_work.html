@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Related Work — Machine Unlearning in Tree-Based Models</title>
+<style>
+  @page { size: A4; margin: 2.2cm; }
+  body { font-family: "Times New Roman", Georgia, serif; font-size: 11pt;
+         line-height: 1.5; color: #111; text-align: justify; }
+  h1 { font-size: 16pt; text-align: center; margin-bottom: 4pt; }
+  h2 { font-size: 13pt; border-bottom: 1px solid #444; padding-bottom: 2pt;
+       margin-top: 22pt; }
+  h3 { font-size: 11.5pt; margin-top: 16pt; margin-bottom: 4pt; }
+  p  { margin: 6pt 0; }
+  .lead { text-align: center; font-style: italic; color: #444; font-size: 10pt;
+          margin-top: 0; }
+  .paper { font-weight: bold; }
+  .term { font-style: italic; }
+  table { border-collapse: collapse; width: 100%; font-size: 9pt;
+          margin: 14pt 0; }
+  caption { caption-side: top; font-weight: bold; font-size: 9.5pt;
+            margin-bottom: 6pt; text-align: left; }
+  th, td { border: 1px solid #555; padding: 4px 6px; text-align: left;
+           vertical-align: top; }
+  th { background: #e9e9e9; }
+  tr.ours td { background: #d9ead3; font-weight: bold; }
+  .boost { color: #a33; font-weight: bold; }
+  ul.axes { margin: 4pt 0 8pt 0; padding-left: 18pt; }
+  ul.axes li { margin: 2pt 0; }
+  .axis-label { font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1>Related Work</h1>
+<p class="lead">Machine Unlearning in Tree-Based Models — Federated Random Forest with Machine Unlearning (KuHAR)</p>
+
+<p>Machine unlearning in tree-based models has received growing attention as
+privacy regulations (e.g., GDPR, LGPD) increasingly mandate the
+<span class="term">right to be forgotten</span>. We organize the literature into
+three groups: (i) unlearning in single decision trees, (ii) unlearning in
+centralized tree ensembles — further split between Bagging-based (Random
+Forests) and Boosting-based (GBDT/XGBoost) approaches — and (iii) federated
+forests with revocation. Table&nbsp;I summarizes how each work compares to the
+proposed framework along four axes: setting (centralized vs. federated),
+ensemble paradigm (Bagging vs. Boosting), unlearning granularity, and unlearning
+exactness.</p>
+
+<h2>A. Unlearning in Single Decision Trees</h2>
+
+<h3>Karn et al. — Decision Tree Unlearning on Microcontrollers (IEEE CAI 2025)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> set-theoretic unlearning for a
+  single decision tree, demonstrated on resource-constrained STM32
+  microcontrollers, targeting class-level forgetting (Class-To-Forget).</li>
+  <li><span class="axis-label">Unlearning:</span> identifies and prunes the
+  nodes/leaves associated with the class to be removed, recomputing the affected
+  subtree structure.</li>
+  <li><span class="axis-label">Our advantage:</span> operates on a single,
+  centralized tree and supports only <span class="term">class-level</span>
+  forgetting; our framework performs <span class="term">participant-level</span>
+  unlearning over a distributed ensemble, removing an entire client's
+  contribution without retraining.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span> single-tree
+  (non-ensemble) method; it does not address federated aggregation nor the
+  gradient-free communication our Bagging design provides.</li>
+</ul>
+
+<h2>B. Unlearning in Centralized Bagging Ensembles</h2>
+
+<h3>HedgeCut (SIGMOD 2021)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> maintains Extremely Randomized
+  Trees (ERT) for low-latency deletions.</li>
+  <li><span class="axis-label">Unlearning:</span> classifies splits as
+  <span class="term">robust</span> or <span class="term">non-robust</span> and
+  pre-computes subtree variants for the non-robust ones, serving deletions
+  instantly.</li>
+  <li><span class="axis-label">Our advantage:</span> supports removing only a
+  tiny fraction of data (~0.1%) and is centralized/binary; it cannot absorb the
+  removal of a <span class="term">dominant</span> participant holding 70% of the
+  data, as in our scenario.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span> Bagging-style (ERT)
+  but centralized; no federated clients.</li>
+</ul>
+
+<h3>DaRE — Data Removal-Enabled Forests (ICML 2021)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> exact unlearning for Random
+  Forests.</li>
+  <li><span class="axis-label">Unlearning:</span> random split nodes near the
+  root, greedy nodes below, caching per-node statistics so only minimal affected
+  subtrees are retrained per deletion.</li>
+  <li><span class="axis-label">Our advantage:</span> exact but centralized and
+  instance-level; we elevate exact unlearning to the <span class="term">client
+  level</span> in horizontal FL — tree purging is exact by construction with
+  <span class="term">zero</span> retraining cost, while DaRE recomputes cached
+  subtrees per removed instance.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span> Bagging (RF),
+  centralized.</li>
+</ul>
+
+<h3>DYNFRS — Efficient RF Unlearning (ICLR 2025)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> efficient framework for RF
+  unlearning.</li>
+  <li><span class="axis-label">Unlearning:</span> combines OCC(q) subsampling
+  (bounding each instance's influence to a fraction of trees), a lazy-tag (LZY)
+  strategy deferring subtree reconstruction, and ERT base learners.</li>
+  <li><span class="axis-label">Our advantage:</span> optimizes
+  <span class="term">instance-level</span> deletion in a centralized forest; it
+  does not model the federated, non-IID, client-partitioned life-cycle where a
+  whole dominant client must be revoked.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span> Bagging (RF/ERT),
+  centralized.</li>
+</ul>
+
+<h2>C. Unlearning in Centralized Boosting Ensembles</h2>
+
+<h3>Lin et al. — Unlearning in GBDT (KDD 2023)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> first unlearning framework for
+  Gradient Boosting Decision Trees (GBDT).</li>
+  <li><span class="axis-label">Unlearning:</span> recomputes split gains after
+  deletion and retrains subtrees whose optimal split changes, using random split
+  candidates and random layers to limit the cascade.</li>
+  <li><span class="axis-label">Our advantage:</span> in
+  <span class="boost">Boosting</span>, each tree is fitted on the residuals of
+  its predecessors, so deletion triggers a <span class="term">sequential,
+  cascading</span> re-evaluation along the chain. Our Bagging trees are
+  independent — unlearning a client never propagates. Also centralized.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span>
+  <span class="boost">Boosting (GBDT)</span>.</li>
+</ul>
+
+<h3>DeltaBoost — GBDT with Efficient Unlearning (SIGMOD 2023)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> GBDT variant engineered for
+  efficient unlearning.</li>
+  <li><span class="axis-label">Unlearning:</span> robust histogram bin-trees,
+  split-neighborhood mechanism, and partial bagging + quantization
+  <span class="term">specifically to weaken the inter-tree dependency</span>
+  inherent to boosting, enabling approximate deletions.</li>
+  <li><span class="axis-label">Our advantage:</span> must add robustness
+  machinery to mitigate the very dependency boosting creates — a problem our
+  Bagging design does not have. Centralized and only approximate, vs. our exact
+  client-level purging.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span>
+  <span class="boost">Boosting (GBDT)</span> + partial bagging patch.</li>
+</ul>
+
+<h2>D. Model-Agnostic and Federated Approaches</h2>
+
+<h3>FUTURE — Flexible Unlearning for Tree Ensembles (CIKM 2025)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> model-agnostic unlearning for
+  tree ensembles (RF, GBDT, XGBoost).</li>
+  <li><span class="axis-label">Unlearning:</span> approximates the discrete
+  ensemble with a differentiable <span class="term">soft decision forest</span>
+  surrogate, performs gradient-based unlearning, then maps updated thresholds
+  back to the hard trees.</li>
+  <li><span class="axis-label">Our advantage:</span> reintroduces gradient-based
+  optimization — and thus gradient exposure — and gives only
+  <span class="term">approximate</span> guarantees, centralized. Our removal is a
+  direct, exact, communication-free ensemble operation.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span> model-agnostic but
+  centralized; surrogate reintroduces gradients.</li>
+</ul>
+
+<h3>RevFRF — Revocable Federated Random Forest (IEEE TDSC 2022)</h3>
+<ul class="axes">
+  <li><span class="axis-label">Summary:</span> closest work to ours — cross-domain
+  RF training under <span class="term">revocable</span> federated learning.</li>
+  <li><span class="axis-label">Unlearning:</span> using homomorphic encryption
+  (HE), a participant is revoked by destroying and rebuilding the random decision
+  tree nodes that depend on the revoked participant's features.</li>
+  <li><span class="axis-label">Our advantage:</span> operates in
+  <span class="term">vertical</span> (feature-partitioned) FL and relies on
+  heavyweight HE (large compute/communication overhead). We target
+  <span class="term">horizontal</span> FL with a realistic
+  <span class="term">dominant-client</span> partition, unlearn via lightweight
+  tree purging without cryptographic primitives, and validate on multi-class HAR
+  (KuHAR, 18 classes) against DeepMLP8.</li>
+  <li><span class="axis-label">Bagging vs. Boosting:</span> Bagging (RF),
+  federated but vertical + HE.</li>
+</ul>
+
+<h2>E. Positioning of Our Work</h2>
+<p>Two observations emerge. First, the majority of efficient tree-unlearning
+methods are <span class="term">centralized</span>; only RevFRF addresses the
+federated setting, and it does so under vertical partitioning with expensive
+homomorphic encryption. Second, a recurring source of complexity in the
+literature is the <span class="boost">Boosting</span> paradigm (XGBoost/GBDT):
+because boosted trees are sequentially dependent on one another's residuals,
+deletions trigger cascading retraining, forcing authors to introduce auxiliary
+robustness mechanisms. In contrast, our framework exploits the inherent
+<span class="term">independence</span> of Bagging: each client's trees are
+trained in isolation, federated aggregation transmits only serialized trees (no
+gradients), and machine unlearning of an entire participant is achieved by
+<span class="term">exact tree purging</span> at zero retraining cost. To the best
+of our knowledge, this is the first work to combine
+<span class="term">horizontal</span> federated Random Forests, a realistic
+dominant-client data distribution, exact participant-level unlearning, and a
+direct comparison against a deep neural network baseline on a multi-class HAR
+dataset.</p>
+
+<table>
+  <caption>TABLE I. Comparison of Machine Unlearning Approaches in Tree-Based Models.</caption>
+  <thead>
+    <tr><th>Work</th><th>Setting</th><th>Ensemble</th><th>Granularity</th><th>Exactness</th><th>Dataset / Task</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Karn et al. (CAI'25)</td><td>Centralized</td><td>Single Tree</td><td>Class-level</td><td>Exact</td><td>MNIST (microcontroller)</td></tr>
+    <tr><td>HedgeCut (SIGMOD'21)</td><td>Centralized</td><td>Bagging (ERT)</td><td>Instance (~0.1%)</td><td>Exact</td><td>Binary classification</td></tr>
+    <tr><td>DaRE (ICML'21)</td><td>Centralized</td><td>Bagging (RF)</td><td>Instance-level</td><td>Exact</td><td>Binary classification</td></tr>
+    <tr><td>DYNFRS (ICLR'25)</td><td>Centralized</td><td>Bagging (RF/ERT)</td><td>Instance-level</td><td>Exact</td><td>Classification (centralized)</td></tr>
+    <tr><td>Lin et al. (KDD'23)</td><td>Centralized</td><td class="boost">Boosting (GBDT)</td><td>Instance-level</td><td>Approx.</td><td>Classification/regression</td></tr>
+    <tr><td>DeltaBoost (SIGMOD'23)</td><td>Centralized</td><td class="boost">Boosting (GBDT)</td><td>Instance-level</td><td>Approx.</td><td>Classification/regression</td></tr>
+    <tr><td>FUTURE (CIKM'25)</td><td>Centralized</td><td>Model-agnostic</td><td>Instance-level</td><td>Approx.</td><td>Tabular (Adult, etc.)</td></tr>
+    <tr><td>RevFRF (TDSC'22)</td><td>Fed. (Vertical, HE)</td><td>Bagging (RF)</td><td>Participant</td><td>Exact</td><td>Cross-domain tabular</td></tr>
+    <tr class="ours"><td>Ours</td><td>Fed. (Horizontal)</td><td>Bagging (RF)</td><td>Client/Participant</td><td>Exact</td><td>KuHAR (18-class HAR)</td></tr>
+  </tbody>
+</table>
+
+</body>
+</html>

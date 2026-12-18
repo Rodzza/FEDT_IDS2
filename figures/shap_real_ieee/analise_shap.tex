@@ -1,0 +1,43 @@
+% ============================================================
+% Análise de Explicabilidade (SHAP) — resultados REAIS do fedt run
+% Formato IEEE NCA — inserir na seção Explainability / Results
+% Dados: simulação federada completa (40 rounds, 10→9 clientes, KuHAR)
+% ============================================================
+
+\subsection{Explainability of the Federated Model (SHAP)}
+\label{sec:shap}
+
+To interpret which spectral components drive the predictions of the proposed
+federated Random Forest, we applied the exact tree explainer
+(\texttt{TreeExplainer})~\cite{lundberg2017shap} to the final aggregated model at
+the last communication round, as well as to each active client's local model.
+Because the input features are the magnitudes of the Fourier transform of the
+KuHAR inertial signals (\texttt{fft\_0}--\texttt{fft\_1799}, i.e., $300$
+frequency bins for each of the six accelerometer/gyroscope channels), the SHAP
+attribution reveals \textit{which frequency bands and sensor channels} the
+forest relies upon to discriminate the $18$ activities.
+
+For the \textbf{global aggregated model} (nine clients, after unlearning the
+dominant participant), the most influential features are
+\texttt{fft\_1201}, \texttt{fft\_1499}, \texttt{fft\_1202}, and
+\texttt{fft\_1498} (channel~5), followed by \texttt{fft\_900} (channel~4) and
+\texttt{fft\_294}, \texttt{fft\_6} (channel~1). Aggregating the mean
+$|\text{SHAP}|$ values per channel shows that the model does \textit{not} depend
+on a single sensor axis: channel~5 ($0.029$), channel~1 ($0.028$), channel~3
+($0.026$) and channel~2 ($0.025$) contribute comparably, confirming that the
+ensemble exploits complementary spectral information across all inertial axes.
+
+A consistent pattern is observed for the \textbf{best-performing active client}
+(client~6, macro F1$=0.764$), whose forest concentrates importance on
+\texttt{fft\_602} (channel~3), \texttt{fft\_1201} (channel~5) and a cluster of
+low-frequency bins of channel~1 (\texttt{fft\_4}, \texttt{fft\_6},
+\texttt{fft\_7}, \texttt{fft\_294}). Low-index bins capture the energy of slow,
+quasi-static postures (sitting, standing, lying), whereas the mid/high-index
+bins discriminate dynamic activities (walking, running, stair climbing).
+
+Notably, the dominant client (client~0), which is \textit{unlearned} after
+round~20, produces \textit{no} SHAP artifacts, since it no longer participates
+in the final round. This provides a visual, model-level confirmation that the
+machine-unlearning procedure (tree purging) effectively removes the forgotten
+participant from the explainable global model, so that the resulting
+attributions reflect only the data of the still-active clients.

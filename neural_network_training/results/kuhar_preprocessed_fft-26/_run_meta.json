@@ -1,0 +1,16 @@
+{
+  "dataset_name": "kuhar_preprocessed_fft",
+  "partition_path": "/home/rodzza/Downloads/FEDT_IDS2-main/partitions/kuhar_preprocessed_fft/dominant_client",
+  "partition_tag": "dominant_client",
+  "created_at_unix": 1781045133.5812218,
+  "model": "ImprovedMLP",
+  "preprocessing": "RobustScaler-global",
+  "loss": "CrossEntropyLoss-weighted",
+  "args": {
+    "num_rounds": 10,
+    "num_clients": 10,
+    "epochs": 1,
+    "batch_size": 64,
+    "learning_rate": 0.001
+  }
+}

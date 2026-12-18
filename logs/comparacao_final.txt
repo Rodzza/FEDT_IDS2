@@ -1,0 +1,19 @@
+# Comparação RF (run 9) x NN (DeepMLP8)
+
+NN: sementes antes=[1, 2, 3], depois=[1, 2, 3]. Valores: média entre clientes por round, depois média entre rounds do período. NN depois = mean ± desvio entre sementes.
+
+| Métrica | Período | RF (run 9) | NN (antes do unlearning) | NN (depois, re-treino sem cliente 0) |
+|---|---|---|---|---|
+| Acurácia | rounds 0–19 (antes) | 0.8202 | 0.8272 ± 0.0000 | 0.5898 ± 0.0000 |
+| Acurácia | rounds 20–39 (depois) | 0.7883 | 0.8968 ± 0.0000 | 0.6959 ± 0.0000 |
+| Acurácia | round 39 (final) | 0.7949 | 0.9078 ± 0.0077 | 0.7206 ± 0.0196 |
+| F1 macro | rounds 0–19 (antes) | 0.7018 | 0.8017 ± 0.0000 | 0.5115 ± 0.0000 |
+| F1 macro | rounds 20–39 (depois) | 0.6573 | 0.8628 ± 0.0000 | 0.6545 ± 0.0000 |
+| F1 macro | round 39 (final) | 0.6696 | 0.8755 ± 0.0111 | 0.6705 ± 0.0245 |
+| MCC | rounds 0–19 (antes) | 0.7950 | 0.8057 ± 0.0000 | 0.5764 ± 0.0000 |
+| MCC | rounds 20–39 (depois) | 0.7600 | 0.8814 ± 0.0000 | 0.6910 ± 0.0000 |
+| MCC | round 39 (final) | 0.7655 | 0.8936 ± 0.0080 | 0.7078 ± 0.0166 |
+
+Ressalva: o RF grava, por cliente, o melhor entre modelo local e global (escolhido pelo F1 no próprio teste); a NN grava só o modelo global. Isso favorece o RF.
+
+salvo: /home/rodzza/Downloads/FEDT_IDS2-main/figures/comparacao_rf_nn_2026-12-17/comparacao_rf_nn.png

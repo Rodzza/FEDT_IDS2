@@ -1,0 +1,44 @@
+{
+    "1": {
+        "fit_time": 1.3908634185791016,
+        "train_loss": 0.4611954710466399,
+        "num_train_samples": 3614,
+        "model_param_count": 8866,
+        "model_size_bytes": 35464,
+        "epochs": 1,
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "round_start_time": 1778695434.7935662,
+        "target_labels": [
+            "<=50K",
+            ">50K"
+        ],
+        "input_features": 104,
+        "output_classes": 2,
+        "evaluate_time": 0.03205418586730957,
+        "inference_time": 0.03205227851867676,
+        "test_loss": 0.3531710806146132,
+        "accuracy": 0.8219026548672567,
+        "precision": 0.8183297394522981,
+        "recall": 0.8219026548672567,
+        "f1_score": 0.8199146864104213,
+        "mcc": 0.49358822004235553,
+        "confusion_matrix": [
+            [
+                0.8930635838150289,
+                0.1069364161849711
+            ],
+            [
+                0.41037735849056606,
+                0.589622641509434
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "<=50K",
+            ">50K"
+        ],
+        "num_test_samples": 904,
+        "round_end_time": 1778695436.3911545,
+        "round_time": 1.597588300704956
+    }
+}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="620" viewBox="0 0 980 620">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#222}.title{font-size:22px;font-weight:700}.axis{font-size:14px}.tick{font-size:12px}.legend{font-size:14px}.grid{stroke:#ddd;stroke-dasharray:4 4}.axisline{stroke:#333;stroke-width:1.4}.err{stroke:#222;stroke-width:1.3}.value{font-size:12px;font-weight:700}</style>
+<text class="title" x="90" y="35">Figura 7 - metricas antes e depois do esquecimento do cliente</text>
+<line class="grid" x1="90" y1="515.0" x2="940" y2="515.0"/>
+<text class="tick" x="78" y="519.0" text-anchor="end">0.0</text>
+<line class="grid" x1="90" y1="470.5" x2="940" y2="470.5"/>
+<text class="tick" x="78" y="474.5" text-anchor="end">0.1</text>
+<line class="grid" x1="90" y1="426.0" x2="940" y2="426.0"/>
+<text class="tick" x="78" y="430.0" text-anchor="end">0.2</text>
+<line class="grid" x1="90" y1="381.5" x2="940" y2="381.5"/>
+<text class="tick" x="78" y="385.5" text-anchor="end">0.3</text>
+<line class="grid" x1="90" y1="337.0" x2="940" y2="337.0"/>
+<text class="tick" x="78" y="341.0" text-anchor="end">0.4</text>
+<line class="grid" x1="90" y1="292.5" x2="940" y2="292.5"/>
+<text class="tick" x="78" y="296.5" text-anchor="end">0.5</text>
+<line class="grid" x1="90" y1="248.0" x2="940" y2="248.0"/>
+<text class="tick" x="78" y="252.0" text-anchor="end">0.6</text>
+<line class="grid" x1="90" y1="203.5" x2="940" y2="203.5"/>
+<text class="tick" x="78" y="207.5" text-anchor="end">0.7</text>
+<line class="grid" x1="90" y1="159.0" x2="940" y2="159.0"/>
+<text class="tick" x="78" y="163.0" text-anchor="end">0.8</text>
+<line class="grid" x1="90" y1="114.5" x2="940" y2="114.5"/>
+<text class="tick" x="78" y="118.5" text-anchor="end">0.9</text>
+<line class="grid" x1="90" y1="70.0" x2="940" y2="70.0"/>
+<text class="tick" x="78" y="74.0" text-anchor="end">1.0</text>
+<line class="axisline" x1="90" y1="515" x2="940" y2="515"/>
+<line class="axisline" x1="90" y1="70" x2="90" y2="515"/>
+<text class="axis" x="32" y="292.5" text-anchor="middle" transform="rotate(-90 32,292.5)">Valor medio</text>
+<rect x="137.5" y="151.3" width="58" height="363.7" fill="#d62728" stroke="#111" stroke-width="1"/>
+<line class="err" x1="166.5" y1="172.5" x2="166.5" y2="130.1"/>
+<line class="err" x1="157.5" y1="172.5" x2="175.5" y2="172.5"/>
+<line class="err" x1="157.5" y1="130.1" x2="175.5" y2="130.1"/>
+<text class="value" x="166.5" y="143.3" text-anchor="middle">0.817</text>
+<rect x="350.0" y="179.4" width="58" height="335.6" fill="#d62728" stroke="#111" stroke-width="1"/>
+<line class="err" x1="379.0" y1="209.4" x2="379.0" y2="149.3"/>
+<line class="err" x1="370.0" y1="209.4" x2="388.0" y2="209.4"/>
+<line class="err" x1="370.0" y1="149.3" x2="388.0" y2="149.3"/>
+<text class="value" x="379.0" y="171.4" text-anchor="middle">0.754</text>
+<rect x="562.5" y="199.5" width="58" height="315.5" fill="#d62728" stroke="#111" stroke-width="1"/>
+<line class="err" x1="591.5" y1="240.0" x2="591.5" y2="159.0"/>
+<line class="err" x1="582.5" y1="240.0" x2="600.5" y2="240.0"/>
+<line class="err" x1="582.5" y1="159.0" x2="600.5" y2="159.0"/>
+<text class="value" x="591.5" y="191.5" text-anchor="middle">0.709</text>
+<rect x="775.0" y="205.7" width="58" height="309.3" fill="#d62728" stroke="#111" stroke-width="1"/>
+<line class="err" x1="804.0" y1="243.3" x2="804.0" y2="168.2"/>
+<line class="err" x1="795.0" y1="243.3" x2="813.0" y2="243.3"/>
+<line class="err" x1="795.0" y1="168.2" x2="813.0" y2="168.2"/>
+<text class="value" x="804.0" y="197.7" text-anchor="middle">0.695</text>
+<rect x="205.5" y="165.9" width="58" height="349.1" fill="#1f77b4" stroke="#111" stroke-width="1"/>
+<line class="err" x1="234.5" y1="189.0" x2="234.5" y2="142.8"/>
+<line class="err" x1="225.5" y1="189.0" x2="243.5" y2="189.0"/>
+<line class="err" x1="225.5" y1="142.8" x2="243.5" y2="142.8"/>
+<text class="value" x="234.5" y="157.9" text-anchor="middle">0.785</text>
+<rect x="418.0" y="186.9" width="58" height="328.1" fill="#1f77b4" stroke="#111" stroke-width="1"/>
+<line class="err" x1="447.0" y1="219.0" x2="447.0" y2="154.7"/>
+<line class="err" x1="438.0" y1="219.0" x2="456.0" y2="219.0"/>
+<line class="err" x1="438.0" y1="154.7" x2="456.0" y2="154.7"/>
+<text class="value" x="447.0" y="178.9" text-anchor="middle">0.737</text>
+<rect x="630.5" y="215.2" width="58" height="299.8" fill="#1f77b4" stroke="#111" stroke-width="1"/>
+<line class="err" x1="659.5" y1="245.8" x2="659.5" y2="184.7"/>
+<line class="err" x1="650.5" y1="245.8" x2="668.5" y2="245.8"/>
+<line class="err" x1="650.5" y1="184.7" x2="668.5" y2="184.7"/>
+<text class="value" x="659.5" y="207.2" text-anchor="middle">0.674</text>
+<rect x="843.0" y="219.4" width="58" height="295.6" fill="#1f77b4" stroke="#111" stroke-width="1"/>
+<line class="err" x1="872.0" y1="251.1" x2="872.0" y2="187.8"/>
+<line class="err" x1="863.0" y1="251.1" x2="881.0" y2="251.1"/>
+<line class="err" x1="863.0" y1="187.8" x2="881.0" y2="187.8"/>
+<text class="value" x="872.0" y="211.4" text-anchor="middle">0.664</text>
+<text class="axis" x="200.5" y="549" text-anchor="middle">Accuracy</text>
+<text class="axis" x="413.0" y="549" text-anchor="middle">Recall</text>
+<text class="axis" x="625.5" y="549" text-anchor="middle">Precision</text>
+<text class="axis" x="838.0" y="549" text-anchor="middle">F1-score</text>
+<rect x="680" y="55" width="18" height="18" fill="#d62728" stroke="#111"/>
+<text class="legend" x="706" y="69">Antes R20 (n=10)</text>
+<rect x="680" y="79" width="18" height="18" fill="#1f77b4" stroke="#111"/>
+<text class="legend" x="706" y="93">Depois R21 (n=9)</text>
+<text class="axis" x="515.0" y="595" text-anchor="middle">Barras = media dos clientes ativos; hastes = desvio padrao populacional</text>
+</svg>

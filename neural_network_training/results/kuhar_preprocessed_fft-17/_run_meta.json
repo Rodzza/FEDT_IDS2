@@ -1,0 +1,17 @@
+{
+  "dataset_name": "kuhar_preprocessed_fft",
+  "partition_path": "/home/rodzza/Downloads/FEDT_IDS2-main/partitions/kuhar_preprocessed_fft/dominant_client",
+  "partition_tag": "dominant_client",
+  "created_at_unix": 1780524872.863425,
+  "args": {
+    "num_rounds": 40,
+    "num_clients": 10,
+    "epochs": 1,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "unlearning_enabled": false,
+    "unlearning_round": 20,
+    "dominant_client_id": 0,
+    "exclude_train_client_ids": "0"
+  }
+}

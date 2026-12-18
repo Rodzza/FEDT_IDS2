@@ -1,0 +1,202 @@
+{
+    "0": {
+        "trees_by_client": 10,
+        "aggregation_time": 5.694741487503052,
+        "avg_execution_time": 26.691925477981567
+    },
+    "1": {
+        "trees_by_client": 20,
+        "aggregation_time": 5.9028236865997314,
+        "avg_execution_time": 26.122859644889832
+    },
+    "2": {
+        "trees_by_client": 30,
+        "aggregation_time": 5.955012083053589,
+        "avg_execution_time": 36.220470333099364
+    },
+    "3": {
+        "trees_by_client": 40,
+        "aggregation_time": 6.278454780578613,
+        "avg_execution_time": 46.44153637886048
+    },
+    "4": {
+        "trees_by_client": 50,
+        "aggregation_time": 6.387847423553467,
+        "avg_execution_time": 56.76715447902679
+    },
+    "5": {
+        "trees_by_client": 60,
+        "aggregation_time": 6.096240758895874,
+        "avg_execution_time": 65.79517111778259
+    },
+    "6": {
+        "trees_by_client": 70,
+        "aggregation_time": 6.674091815948486,
+        "avg_execution_time": 77.31019191741943
+    },
+    "7": {
+        "trees_by_client": 80,
+        "aggregation_time": 6.710953950881958,
+        "avg_execution_time": 86.3100367307663
+    },
+    "8": {
+        "trees_by_client": 90,
+        "aggregation_time": 7.0518128871917725,
+        "avg_execution_time": 96.65469760894776
+    },
+    "9": {
+        "trees_by_client": 100,
+        "aggregation_time": 7.107408761978149,
+        "avg_execution_time": 107.5081523180008
+    },
+    "10": {
+        "trees_by_client": 110,
+        "aggregation_time": 7.478356838226318,
+        "avg_execution_time": 117.85278391838074
+    },
+    "11": {
+        "trees_by_client": 120,
+        "aggregation_time": 7.438520431518555,
+        "avg_execution_time": 127.16483035087586
+    },
+    "12": {
+        "trees_by_client": 130,
+        "aggregation_time": 7.762883424758911,
+        "avg_execution_time": 138.55333387851715
+    },
+    "13": {
+        "trees_by_client": 140,
+        "aggregation_time": 7.690478324890137,
+        "avg_execution_time": 148.60191776752472
+    },
+    "14": {
+        "trees_by_client": 150,
+        "aggregation_time": 8.033456802368164,
+        "avg_execution_time": 159.7503271341324
+    },
+    "15": {
+        "trees_by_client": 160,
+        "aggregation_time": 8.228939533233643,
+        "avg_execution_time": 169.0284794330597
+    },
+    "16": {
+        "trees_by_client": 170,
+        "aggregation_time": 8.58867621421814,
+        "avg_execution_time": 180.56821262836456
+    },
+    "17": {
+        "trees_by_client": 180,
+        "aggregation_time": 9.047594785690308,
+        "avg_execution_time": 187.3603716135025
+    },
+    "18": {
+        "trees_by_client": 190,
+        "aggregation_time": 8.895584344863892,
+        "avg_execution_time": 199.00967588424683
+    },
+    "19": {
+        "trees_by_client": 200,
+        "aggregation_time": 9.128773927688599,
+        "avg_execution_time": 209.85133695602417
+    },
+    "20": {
+        "trees_by_client": 210,
+        "aggregation_time": 7.119690418243408,
+        "avg_execution_time": 36.143815112113955
+    },
+    "21": {
+        "trees_by_client": 220,
+        "aggregation_time": 7.218485355377197,
+        "avg_execution_time": 36.88358678817749
+    },
+    "22": {
+        "trees_by_client": 230,
+        "aggregation_time": 7.60309910774231,
+        "avg_execution_time": 39.60974118709564
+    },
+    "23": {
+        "trees_by_client": 240,
+        "aggregation_time": 7.918114423751831,
+        "avg_execution_time": 41.563922595977786
+    },
+    "24": {
+        "trees_by_client": 250,
+        "aggregation_time": 8.19844126701355,
+        "avg_execution_time": 42.43649451732635
+    },
+    "25": {
+        "trees_by_client": 260,
+        "aggregation_time": 8.419929027557373,
+        "avg_execution_time": 44.00742511749267
+    },
+    "26": {
+        "trees_by_client": 270,
+        "aggregation_time": 8.705103635787964,
+        "avg_execution_time": 45.84570832252503
+    },
+    "27": {
+        "trees_by_client": 280,
+        "aggregation_time": 8.980374813079834,
+        "avg_execution_time": 48.2191321849823
+    },
+    "28": {
+        "trees_by_client": 290,
+        "aggregation_time": 9.384524822235107,
+        "avg_execution_time": 48.926030206680295
+    },
+    "29": {
+        "trees_by_client": 300,
+        "aggregation_time": 9.604997158050537,
+        "avg_execution_time": 50.177890634536745
+    },
+    "30": {
+        "trees_by_client": 310,
+        "aggregation_time": 9.83057188987732,
+        "avg_execution_time": 51.269946002960204
+    },
+    "31": {
+        "trees_by_client": 320,
+        "aggregation_time": 10.12558650970459,
+        "avg_execution_time": 54.55528066158295
+    },
+    "32": {
+        "trees_by_client": 330,
+        "aggregation_time": 10.572957754135132,
+        "avg_execution_time": 55.87296013832092
+    },
+    "33": {
+        "trees_by_client": 340,
+        "aggregation_time": 10.819605827331543,
+        "avg_execution_time": 56.89721252918243
+    },
+    "34": {
+        "trees_by_client": 350,
+        "aggregation_time": 11.169404029846191,
+        "avg_execution_time": 59.447994685173036
+    },
+    "35": {
+        "trees_by_client": 360,
+        "aggregation_time": 11.397466659545898,
+        "avg_execution_time": 60.588095378875735
+    },
+    "36": {
+        "trees_by_client": 370,
+        "aggregation_time": 11.570003032684326,
+        "avg_execution_time": 61.21355776786804
+    },
+    "37": {
+        "trees_by_client": 380,
+        "aggregation_time": 11.784119129180908,
+        "avg_execution_time": 62.96077826023102
+    },
+    "38": {
+        "trees_by_client": 390,
+        "aggregation_time": 12.161751985549927,
+        "avg_execution_time": 65.37700226306916
+    },
+    "39": {
+        "trees_by_client": 400,
+        "aggregation_time": 12.424979448318481,
+        "avg_execution_time": 67.44279584884643
+    }
+}
